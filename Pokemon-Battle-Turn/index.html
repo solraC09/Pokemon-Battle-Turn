@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto - Luta</title>
+    <link rel="icon" href="assets/imgs/favicon-16x16.png">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body style="background-image: url(assets/imgs/battle-background.gif);">
+
+    <div id="tela-fullscreen">
+
+        <div id="menu">
+            <h2>Escolha seu Pokémon</h2>
+            <input type="text" id="pokeInput" placeholder="Ex: pikachu">
+        </div>
+
+        <h2>Para jogar, entre em tela cheia</h2>
+        <button id="go-fullscreen">Entrar em Tela Cheia</button>
+    </div>
+
+    <div id="tela-jogo" style="display: none;">
+        <div class="lifebar1">
+            <strong class="name1"> -- </strong>
+            <div class="lifebar">
+                <div class="bar" style="width: 10%;"></div>
+            </div>
+        </div>
+        <img src="#" alt="pokemon" class="img1">
+
+        <div class="game-controls1">
+            <button class="attack-button1" >Atacar</button> 
+        </div>
+
+        <div class="battle-log">
+            <ul id="log"></ul>
+        </div>
+
+
+        <div class="lifebar2">
+            <strong class="name2"> -- </strong>
+            <div class="lifebar">
+                <div class="bar" style="width: 10%;"></div>
+            </div>
+        </div>
+        <img src="#" alt="pokemon" class="img2">
+
+        <div class="game-controls2">
+            <button class="attack-button2" >Atacar</button> 
+        </div>
+    </div>
+
+    <div id="victory-message" style="display:none;">
+        <h1></h1>
+        <p class="victory-message">Jogar Novamente</p>
+    </div>
+
+
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
