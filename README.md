@@ -1,6 +1,6 @@
 Projeto: Batalha Pokémon
 
-Resumo:
+
 Jogo simples de batalha entre dois Pokémons, criado com HTML, CSS e JavaScript. O jogador escolhe um Pokémon (pelo nome), entra em tela cheia e enfrenta um adversário aleatório. Cada personagem tem vida, ataque e defesa; o combate usa fatores randômicos para calcular dano, cura automática em defesa bem-sucedida e um log que mostra as ações da batalha.
 
 Funcionalidades principais
